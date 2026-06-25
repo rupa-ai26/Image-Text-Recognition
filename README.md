@@ -44,7 +44,7 @@ pip install pillow
 
 Also install Tesseract OCR on your system.
 
-▶ How to Run
+ How to Run
 
 1. Clone the repository:
 
